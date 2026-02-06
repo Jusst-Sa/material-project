@@ -1,0 +1,212 @@
+[
+  {
+    "title": "Landing Page Redesign",
+    "created": "2024-01-12",
+    "state": "completed",
+    "owner": "sarah",
+    "category": "frontend"
+  },
+  {
+    "title": "User Authentication Flow",
+    "created": "2024-01-18",
+    "state": "in_progress",
+    "owner": "mohamed",
+    "category": "backend"
+  },
+  {
+    "title": "Database Cleanup",
+    "created": "2024-01-22",
+    "state": "pending",
+    "owner": "lina",
+    "category": "backend"
+  },
+  {
+    "title": "Mobile Layout Fixes",
+    "created": "2024-01-25",
+    "state": "completed",
+    "owner": "alex",
+    "category": "frontend"
+  },
+  {
+    "title": "API Rate Limiting",
+    "created": "2024-01-29",
+    "state": "in_review",
+    "owner": "nora",
+    "category": "backend"
+  },
+  {
+    "title": "Dark Mode Support",
+    "created": "2024-02-02",
+    "state": "in_progress",
+    "owner": "daniel",
+    "category": "frontend"
+  },
+  {
+    "title": "Accessibility Improvements",
+    "created": "2024-02-05",
+    "state": "pending",
+    "owner": "emma",
+    "category": "ui"
+  },
+  {
+    "title": "Search Optimization",
+    "created": "2024-02-08",
+    "state": "completed",
+    "owner": "lucas",
+    "category": "frontend"
+  },
+  {
+    "title": "Payment Integration",
+    "created": "2024-02-11",
+    "state": "in_progress",
+    "owner": "rachel",
+    "category": "backend"
+  },
+  {
+    "title": "Email Notifications",
+    "created": "2024-02-14",
+    "state": "completed",
+    "owner": "hannah",
+    "category": "marketing"
+  },
+  {
+    "title": "Session Management",
+    "created": "2024-02-17",
+    "state": "in_review",
+    "owner": "ali",
+    "category": "security"
+  },
+  {
+    "title": "Logging System Update",
+    "created": "2024-02-20",
+    "state": "pending",
+    "owner": "ben",
+    "category": "backend"
+  },
+  {
+    "title": "Image Compression",
+    "created": "2024-02-23",
+    "state": "completed",
+    "owner": "fatima",
+    "category": "frontend"
+  },
+  {
+    "title": "Form Validation Cleanup",
+    "created": "2024-02-26",
+    "state": "in_progress",
+    "owner": "nina",
+    "category": "frontend"
+  },
+  {
+    "title": "Analytics Dashboard",
+    "created": "2024-03-01",
+    "state": "pending",
+    "owner": "sam",
+    "category": "data"
+  },
+  {
+    "title": "User Onboarding",
+    "created": "2024-03-04",
+    "state": "completed",
+    "owner": "kevin",
+    "category": "product"
+  },
+  {
+    "title": "Performance Testing",
+    "created": "2024-03-07",
+    "state": "in_review",
+    "owner": "victor",
+    "category": "qa"
+  },
+  {
+    "title": "Localization Setup",
+    "created": "2024-03-10",
+    "state": "in_progress",
+    "owner": "mina",
+    "category": "frontend"
+  },
+  {
+    "title": "Security Patch Update",
+    "created": "2024-03-13",
+    "state": "completed",
+    "owner": "steven",
+    "category": "security"
+  },
+  {
+    "title": "Cache Strategy Review",
+    "created": "2024-03-16",
+    "state": "pending",
+    "owner": "paul",
+    "category": "backend"
+  },
+  {
+    "title": "Release Notes",
+    "created": "2024-03-19",
+    "state": "completed",
+    "owner": "mark",
+    "category": "product"
+  },
+  {
+    "title": "Bug Fix Sprint",
+    "created": "2024-03-22",
+    "state": "in_progress",
+    "owner": "teamlead",
+    "category": "engineering"
+  },
+  {
+    "title": "UI Polish Pass",
+    "created": "2024-03-25",
+    "state": "pending",
+    "owner": "claire",
+    "category": "ui"
+  },
+  {
+    "title": "Dependency Updates",
+    "created": "2024-03-28",
+    "state": "completed",
+    "owner": "devops",
+    "category": "infrastructure"
+  },
+  {
+    "title": "SEO Improvements",
+    "created": "2024-03-31",
+    "state": "in_review",
+    "owner": "james",
+    "category": "marketing"
+  },
+  {
+    "title": "Error Handling Review",
+    "created": "2024-04-03",
+    "state": "pending",
+    "owner": "irene",
+    "category": "backend"
+  },
+  {
+    "title": "Component Refactor",
+    "created": "2024-04-06",
+    "state": "in_progress",
+    "owner": "youssef",
+    "category": "frontend"
+  },
+  {
+    "title": "Monitoring Alerts",
+    "created": "2024-04-09",
+    "state": "completed",
+    "owner": "ops",
+    "category": "devops"
+  },
+  {
+    "title": "Documentation Update",
+    "created": "2024-04-12",
+    "state": "pending",
+    "owner": "writer",
+    "category": "documentation"
+  },
+  {
+    "title": "Feature Flag Cleanup",
+    "created": "2024-04-15",
+    "state": "in_review",
+    "owner": "release",
+    "category": "product"
+  }
+]
